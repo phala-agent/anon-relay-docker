@@ -19,6 +19,7 @@ configs:
     content: |
       AgreeToTerms 1
       ControlPort 9051
+      SocksPort 9050
       Log notice file /var/log/anon/notices.log
       ExitRelay 0
       ORPort 9001
