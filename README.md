@@ -35,7 +35,11 @@ Deploy a Anon Relay using Docker and participate in expanding the Anyone Network
    ```
    docker exec -it anon-relay nyx
    ```
-   
+
+## Deploy on Phala Cloud
+
+Phala Cloud deploys the Compose file into the CVM without separate source files, so the Dockerfile is embedded in `docker-compose.yml` with `build.dockerfile_inline`. Use the deploy button below or provide the Compose file to Phala Cloud; no extra build files or secrets are required.
+
 ## URLs
  * Website:           https://anyone.io
  * Documentation:     https://docs.anyone.io
